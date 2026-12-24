@@ -8,22 +8,22 @@
       name="description"
       content="Demandez à Gontran : il retrouve la réponse dans vos papiers, et vous montre le document d’où elle vient."
     />
-    <meta name="theme-color" content="#3f6fbf" />
+    <meta name="theme-color" content="#fcfcfd" />
     <meta property="og:title" content="Demandez à Gontran. Il sait où c’est rangé." />
     <meta property="og:description" content="Le majordome de vos documents, sur votre Mac." />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/png" href="./icon.png" />
     <link rel="apple-touch-icon" href="./icon.png" />
-    <script type="module" crossorigin src="./assets/index-DJiBgJCr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BrYHIL4V.css">
+    <script type="module" crossorigin src="./assets/index-C0eNj8ZY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-GpB2qXxv.css">
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
 
-    <div class="hero">
-      <header class="top wrap">
+    <header class="top">
+      <div class="wrap">
         <a class="logo" href="./">
-          <svg viewBox="0 6 24 12" width="38" height="19" fill="currentColor" aria-hidden="true">
+          <svg viewBox="0 6 24 12" width="34" height="17" fill="currentColor" aria-hidden="true">
             <path d="M11.8 10.2C10.4 7.6 7.2 7.8 5.9 10.4 5 12.2 3.2 12.4 1.4 10.9 1.6 15 4.8 17 7.8 16.4c2.4-.5 3.7-2 4-3.8z" />
             <path d="M12.2 10.2C13.6 7.6 16.8 7.8 18.1 10.4 19 12.2 20.8 12.4 22.6 10.9 22.4 15 19.2 17 16.2 16.4c-2.4-.5-3.7-2-4-3.8z" />
           </svg>
@@ -32,140 +32,176 @@
         <nav aria-label="Dans cette page">
           <a href="#app">L’app</a>
           <a href="#donnees">Vos données</a>
-          <a href="#obtenir">L’obtenir</a>
+          <a href="#questions">Questions</a>
+          <a class="button" href="#obtenir">L’obtenir</a>
         </nav>
-      </header>
+      </div>
+    </header>
 
-      <main id="contenu" class="hero-main wrap">
-        <h1><span class="call">Demandez à&nbsp;Gontran.</span> <span class="knows">Il sait où c’est&nbsp;rangé.</span></h1>
-
-        <div class="pitch">
-          <p class="lead">
-            Confiez-lui vos papiers. Il retrouve la réponse, et vous montre le document d’où elle vient.
-          </p>
-          <div data-offer="short"></div>
-        </div>
-
+    <main id="contenu">
+      <section class="hero wrap">
         <div id="stage" class="stage" aria-hidden="true">
           <img src="./gontran.webp" alt="" width="616" height="791" fetchpriority="high" />
         </div>
+        <h1>
+          <span class="sr-only">Demandez à Gontran. Il sait où c’est rangé.</span>
+          <span aria-hidden="true">Demandez à&nbsp;Gontran.</span>
+          <span aria-hidden="true" class="finds">Il retrouve <span id="found" class="found"><span id="found-text">votre bail</span>&nbsp;<i id="found-icon" class="icon3d"></i></span></span>
+        </h1>
+        <p class="lead">Confiez-lui vos papiers. Il retrouve la réponse, et vous montre le document d’où elle vient.</p>
+        <div data-offer></div>
+      </section>
 
-        <section class="demo" aria-labelledby="demo-title">
-          <h2 id="demo-title">Posez-lui une question</h2>
-          <div class="questions">
-            <button type="button" data-question="bail" aria-pressed="false">Quand finit mon bail&nbsp;?</button>
-            <button type="button" data-question="plombier" aria-pressed="false">Combien ai-je payé le plombier&nbsp;?</button>
-            <button type="button" data-question="medecin" aria-pressed="false">Qu’a dit le médecin pour Léa&nbsp;?</button>
+      <section id="demo" class="band">
+        <div class="split wrap">
+          <div class="text">
+            <h2>Posez-lui une&nbsp;question.</h2>
+            <p class="lead">Vous écrivez comme vous parlez. Il cherche dans vos papiers et vous répond.</p>
+            <div class="questions">
+              <button type="button" data-question="bail" aria-pressed="false">Quand finit mon bail&nbsp;?</button>
+              <button type="button" data-question="plombier" aria-pressed="false">Combien ai-je payé le plombier&nbsp;?</button>
+              <button type="button" data-question="medecin" aria-pressed="false">Qu’a dit le médecin pour Léa&nbsp;?</button>
+            </div>
+            <p class="fine">Démonstration avec des documents fictifs.</p>
+            <p id="live" class="sr-only" aria-live="polite"></p>
           </div>
-          <div class="exchange" aria-hidden="true">
-            <p id="reply" class="reply">Bonjour. Que puis-je retrouver pour vous&nbsp;?</p>
-            <div id="sheet" class="sheet">
-              <p id="sheet-name" class="sheet-name"></p>
-              <p id="sheet-text"></p>
-              <i></i><i class="short"></i>
+          <div class="scene desk" aria-hidden="true">
+            <div id="desk-stage" class="stage">
+              <img src="./gontran.webp" alt="" width="616" height="791" loading="lazy" />
+            </div>
+            <div class="card chat">
+              <p id="asked" class="bubble mine">Quand finit mon bail&nbsp;?</p>
+              <p id="reply" class="bubble">Bonjour. Que puis-je retrouver pour vous&nbsp;?</p>
+              <div id="sheet" class="sheet">
+                <i class="icon3d is-document"></i>
+                <div>
+                  <p id="sheet-name" class="sheet-name"></p>
+                  <p id="sheet-text"></p>
+                </div>
+              </div>
             </div>
           </div>
-          <p class="fine">Démonstration avec des documents fictifs.</p>
-          <p id="live" class="sr-only" aria-live="polite"></p>
-        </section>
-      </main>
-    </div>
+        </div>
+      </section>
 
-    <section id="app" class="app">
-      <div class="wrap">
-        <h2>Une réponse claire. Et&nbsp;la&nbsp;preuve, juste derrière.</h2>
-        <p class="lead">Vous écrivez comme vous parlez. Gontran cite le document, et vous le rouvrez en un clic.</p>
+      <section id="app" class="app wrap">
+        <h2>Une réponse claire. Et&nbsp;la&nbsp;preuve, juste&nbsp;derrière.</h2>
+        <p class="lead">Gontran cite le document, et vous le rouvrez en un clic.</p>
         <div class="screens">
           <img class="screen-chat" src="./app-reponse.webp" width="1360" height="800" loading="lazy"
             alt="L’app Gontran sur Mac. À la question « Quand finit mon bail ? », il répond : le 31 août 2027, avec trois mois de préavis, et cite le fichier Bail appartement.pdf." />
           <img class="screen-doc" src="./app-document.webp" width="1000" height="720" loading="lazy"
             alt="Le même bail, ouvert dans Gontran." />
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="confier" class="give wrap">
-      <div class="give-papers">
-        <div class="pile" aria-hidden="true">
-          <div class="paper p1"><b>Garantie lave-linge</b><i></i><i class="short"></i><p>Valable jusqu’au <mark>3&nbsp;mai&nbsp;2027</mark></p><i></i></div>
-          <div class="paper p2"><b>Facture plomberie</b><i></i><i class="short"></i><p>Total à payer&nbsp;: <mark>184,00&nbsp;€</mark></p><i></i></div>
-          <div class="paper p3"><b>Contrat d’assurance habitation</b><i></i><i></i><p>Franchise dégât des eaux&nbsp;: <mark>150&nbsp;€</mark></p><i></i><i class="short"></i></div>
-        </div>
-        <h2>Donnez-lui la pile.</h2>
-        <p class="lead">Baux, factures, contrats, garanties. Glissez vos PDF dans l’app et choisissez où les ranger. Il les lit, et garde une copie de chaque original.</p>
-      </div>
-      <div class="give-notes">
-        <div class="notes" aria-hidden="true">
-          <p>Léa chausse du <mark>31</mark>.</p>
-          <p>Le double des clés est chez <mark>Mme&nbsp;Roussel</mark>.</p>
-          <p>Maman est née un <mark>14&nbsp;octobre</mark>.</p>
-        </div>
-        <h2>Dites-lui le reste.</h2>
-        <p class="lead">Tout n’est pas écrit quelque part. Demandez-lui de le retenir, il s’en souviendra la prochaine fois.</p>
-      </div>
-    </section>
-
-    <section id="donnees" class="data">
-      <div class="wrap">
-        <h2>Vos fichiers restent sur&nbsp;votre&nbsp;Mac.</h2>
-        <p class="lead">Gontran les range chez vous, pas sur un serveur à lui. L’IA ne reçoit que ce qu’elle doit lire pour travailler.</p>
-        <div class="flow">
-          <div class="mac">
-            <h3>Sur votre Mac</h3>
-            <ul>
-              <li>Vos fichiers et leurs copies</li>
-              <li>Le classement que Gontran en fait</li>
-              <li>Vos conversations</li>
-            </ul>
+      <section id="confier" class="band">
+        <div class="split wrap">
+          <div class="text">
+            <h2>Donnez-lui la&nbsp;pile.</h2>
+            <p class="lead">Baux, factures, contrats, garanties. Glissez vos PDF dans l’app et choisissez où les ranger. Il les lit, et garde une copie de chaque original.</p>
           </div>
-          <div class="sent">
-            <h3>Ce qui part vers l’IA</h3>
-            <ul>
-              <li><b>Quand vous rangez un document,</b> son texte, pour que Claude le lise.</li>
-              <li><b>Quand vous posez une question,</b> la question et les passages utiles à la réponse.</li>
-            </ul>
+          <div class="scene pile" aria-hidden="true">
+            <div class="card paper p1"><b>Garantie lave-linge</b><i></i><i class="short"></i><p>Valable jusqu’au <mark>3&nbsp;mai&nbsp;2027</mark></p><i></i></div>
+            <div class="card paper p2"><b>Facture plomberie</b><i></i><i class="short"></i><p>Total à payer&nbsp;: <mark>184,00&nbsp;€</mark></p><i></i></div>
+            <div class="card paper p3"><b>Contrat d’assurance habitation</b><i></i><i class="short"></i><p>Franchise dégât des eaux&nbsp;: <mark>150&nbsp;€</mark></p><i></i></div>
+            <span class="icon3d is-folder"></span>
           </div>
         </div>
-        <p class="promise">Et si l’IA veut supprimer quelque chose, Gontran vous demande d’abord votre accord.</p>
-      </div>
-    </section>
+      </section>
 
-    <section id="questions" class="faq wrap">
-      <h2>Avant de l’engager</h2>
-      <div>
-        <details>
-          <summary>De quoi ai-je besoin&nbsp;?</summary>
-          <p>D’un Mac sous macOS 13 ou plus récent, et d’un abonnement Claude, l’IA dont Gontran se sert pour lire et répondre. Au premier lancement, l’app vous guide pour la connecter.</p>
-        </details>
-        <details>
-          <summary>Et avec ChatGPT&nbsp;?</summary>
-          <p>C’est possible pour discuter, si Codex, le programme d’OpenAI, est déjà installé sur votre Mac. Pour débuter, Claude est plus simple.</p>
-        </details>
-        <details>
-          <summary>Lit-il les papiers scannés&nbsp;?</summary>
-          <p>Pas encore, si le scan est une simple image. Il lit les PDF qui contiennent du texte, comme ceux que vous envoient votre banque ou votre assurance, et les fichiers texte.</p>
-        </details>
-        <details>
-          <summary>Peut-il se tromper&nbsp;?</summary>
-          <p>Oui, comme toute IA. C’est pour cela que vous pouvez rouvrir le document et vérifier.</p>
-        </details>
-        <details>
-          <summary>Que deviennent mes fichiers si j’arrête&nbsp;?</summary>
-          <p>Rien. Vos originaux n’ont pas bougé, et les copies de Gontran sont dans un dossier de votre Mac.</p>
-        </details>
-      </div>
-    </section>
-
-    <section id="obtenir" class="get">
-      <div class="wrap">
-        <div class="get-text">
-          <h2>À votre service.</h2>
-          <div data-offer="full"></div>
-          <footer>Gontran, le majordome de vos documents.</footer>
+      <section>
+        <div class="split flip wrap">
+          <div class="text">
+            <h2>Dites-lui le&nbsp;reste.</h2>
+            <p class="lead">Tout n’est pas écrit quelque part. Demandez-lui de le retenir, il s’en souviendra la prochaine fois.</p>
+          </div>
+          <div class="scene notes" aria-hidden="true">
+            <p class="bubble mine">Léa chausse du 31.</p>
+            <p class="bubble mine">Le double des clés est chez Mme&nbsp;Roussel.</p>
+            <p class="bubble mine">Maman est née un 14&nbsp;octobre.</p>
+            <p class="bubble"><i class="icon3d is-memory"></i>C’est retenu.</p>
+          </div>
         </div>
+      </section>
+
+      <section id="donnees" class="band data">
+        <div class="wrap">
+          <h2>Vos fichiers restent sur&nbsp;votre&nbsp;Mac.</h2>
+          <p class="lead">Gontran les range chez vous, pas sur un serveur à lui. L’IA ne reçoit que ce qu’elle doit lire pour travailler.</p>
+          <div class="flow">
+            <div class="card">
+              <h3>Sur votre Mac</h3>
+              <ul>
+                <li>Vos fichiers et leurs copies</li>
+                <li>Le classement que Gontran en fait</li>
+                <li>Vos conversations</li>
+              </ul>
+            </div>
+            <div class="card sent">
+              <h3>Ce qui part vers l’IA</h3>
+              <ul>
+                <li><b>Quand vous rangez un document,</b> son texte, pour que Claude le lise.</li>
+                <li><b>Quand vous posez une question,</b> la question et les passages utiles à la réponse.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="split wrap">
+          <div class="text">
+            <h2>Il demande avant de&nbsp;supprimer.</h2>
+            <p class="lead">Si l’IA veut supprimer quelque chose, Gontran vous demande d’abord votre accord.</p>
+          </div>
+          <div class="scene" aria-hidden="true">
+            <div class="card ask">
+              <b>Supprimer cet élément&nbsp;?</b>
+              <p class="ask-item"><span>Document</span>Facture plomberie.pdf</p>
+              <p>Il sera retiré de Gontran avec tous ses liens.</p>
+              <div><span class="fake-button">Annuler</span><span class="fake-button is-danger">Supprimer</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="questions" class="band">
+        <div class="faq wrap">
+          <h2>Avant de l’engager</h2>
+          <div>
+            <details>
+              <summary>De quoi ai-je besoin&nbsp;?</summary>
+              <p>D’un Mac sous macOS 13 ou plus récent, et d’un abonnement Claude, l’IA dont Gontran se sert pour lire et répondre. Au premier lancement, l’app vous guide pour la connecter.</p>
+            </details>
+            <details>
+              <summary>Et avec ChatGPT&nbsp;?</summary>
+              <p>C’est possible pour discuter, si Codex, le programme d’OpenAI, est déjà installé sur votre Mac. Pour débuter, Claude est plus simple.</p>
+            </details>
+            <details>
+              <summary>Lit-il les papiers scannés&nbsp;?</summary>
+              <p>Oui, en PDF. La reconnaissance de texte de votre Mac s’en charge, sans que l’image quitte votre ordinateur. Il lit aussi les PDF que vous envoient votre banque ou votre assurance, et les fichiers texte.</p>
+            </details>
+            <details>
+              <summary>Peut-il se tromper&nbsp;?</summary>
+              <p>Oui, comme toute IA. C’est pour cela que vous pouvez rouvrir le document et vérifier.</p>
+            </details>
+            <details>
+              <summary>Que deviennent mes fichiers si j’arrête&nbsp;?</summary>
+              <p>Rien. Vos originaux n’ont pas bougé, et les copies de Gontran sont dans un dossier de votre Mac.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="obtenir" class="get wrap">
         <img src="./gontran-salue.webp" alt="Gontran s’incline en souriant." width="616" height="791" loading="lazy" />
-      </div>
-    </section>
+        <h2>À votre service.</h2>
+        <div data-offer></div>
+      </section>
+    </main>
+
+    <footer class="wrap">Gontran, le majordome de vos documents.</footer>
 
   </body>
 </html>
