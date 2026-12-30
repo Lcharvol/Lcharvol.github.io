@@ -1,27 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-	<title>2048_lcharvol</title>
-	<link href="css/main.css" type="text/css" rel="stylesheet" />
-	<link href="https://fonts.googleapis.com/css?family=Oswald" rel="stylesheet">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>2048, par Lucas Charvolin</title>
+	<meta name="description" content="2048 en JavaScript, codé en 2017.">
+	<meta name="theme-color" content="#dde3f4">
+	<link rel="icon" href="../home/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&amp;display=swap">
+	<link rel="stylesheet" href="../jeux/jeux.css">
+	<link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-	<div id="entete">
-		<div id="score"></div>
-		<div onclick="restart_game()" id="btn_restart">
-			<p>Restart</p>
+	<header>
+		<a href="../">Retour aux projets</a>
+		<h1>2048</h1>
+		<p>Glissez les tuiles avec les flèches du clavier, ou du doigt. Deux tuiles égales n’en font plus qu’une.</p>
+		<div class="bar">
+			<div class="score">Score <div id="score"></div></div>
+			<button type="button" onclick="restart_game()">Recommencer</button>
 		</div>
-	</div>
-	<div id="fond"></div>
-	<div id="lose_box">
-		<div id="lose_screen" >
-			<p>Game over !</p>
-			<div onclick="restart_game()" id="btn_tryagain">
-			<p>Try Again</p>
+	</header>
+	<main id="game" data-swipe>
+		<div id="fond"></div>
+		<div id="lose_box">
+			<p>Perdu</p>
+			<button type="button" onclick="restart_game()">Rejouer</button>
 		</div>
-		</div>
-	</div>
+	</main>
+	<script src="js/main.js"></script>
+	<script src="js/move.js"></script>
+	<script src="../jeux/controles.js"></script>
 </body>
-<script type="text/javascript" src="js/main.js"></script>
-<script type="text/javascript" src="js/move.js"></script>
 </html>

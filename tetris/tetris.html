@@ -1,23 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-	<title>Tetris</title>
-	<link rel="stylesheet" type="text/css" href="css/main.css" /> 
-	<link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Tetris, par Lucas Charvolin</title>
+	<meta name="description" content="Tetris en JavaScript, codé en 2017.">
+	<meta name="theme-color" content="#dde3f4">
+	<link rel="icon" href="../home/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400..800&amp;display=swap">
+	<link rel="stylesheet" href="../jeux/jeux.css">
+	<link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-	<div id="title_contner"></div>
-	<div id="score_contner">
-		<p>Score:</p>
-		<p id="score" >0</p>
-		<div id="restart_button" onclick="restart()"><p>Restart</p></div>
-	</div>
-	<div id="map">
+	<header>
+		<a href="../">Retour aux projets</a>
+		<h1>Tetris</h1>
+		<p>Flèches gauche et droite pour déplacer, haut pour tourner, bas pour descendre.</p>
+		<div class="bar">
+			<div class="score">Score <div id="score">0</div></div>
+			<button type="button" onclick="restart(); this.blur()">Recommencer</button>
+		</div>
+	</header>
+	<main id="map">
 		<div id="inner_map"></div>
 		<div id="fixed_block"></div>
+	</main>
+	<div class="pad">
+		<button type="button" data-key="37" aria-label="Gauche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+		<button type="button" data-key="38" aria-label="Tourner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2-5l2 2M19 4v5h-5"/></svg></button>
+		<button type="button" data-key="40" aria-label="Descendre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
+		<button type="button" data-key="39" aria-label="Droite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
 	</div>
+	<script src="js/main.js"></script>
+	<script src="js/rotate.js"></script>
+	<script src="../jeux/controles.js"></script>
 </body>
-<script type="text/javascript" src="js/main.js"></script>
-<script type="text/javascript" src="js/rotate.js"></script>
-<script type="text/javascript" src="js/tools.js"></script>
 </html>

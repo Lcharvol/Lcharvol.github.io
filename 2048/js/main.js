@@ -84,26 +84,20 @@ function	add_new_piece()
 	}
 }
 
+var tile_colors = {
+	2: "#ffffff", 4: "#ffe08a", 8: "#ffc629", 16: "#ff8a2b", 32: "#ff9ec0", 64: "#f0609a",
+	128: "#0b7a4e", 256: "#1f5fe0", 512: "#8e1f3f", 1024: "#5b2a86", 2048: "#17123b"
+};
+
 function	actu_color()
 {
 	var carres = document.getElementsByClassName('carre');
 	var i = 0;
 	while (i < carres.length)
 	{
-		if (carres[i].innerHTML == "<h1>4</h1>")
-		 	carres[i].style.backgroundColor = "rgb(237,224,200)";
-		if (carres[i].innerHTML == "<h1>8</h1>")
-		 	carres[i].style.backgroundColor = "rgb(242,177,121)";
-		if (carres[i].innerHTML == "<h1>16</h1>")
-		 	carres[i].style.backgroundColor = "rgb(245,149,99)";
-		if (carres[i].innerHTML == "<h1>32</h1>")
-		 	carres[i].style.backgroundColor = "rgb(246,124,95)";
-		if (carres[i].innerHTML == "<h1>64</h1>")
-		 	carres[i].style.backgroundColor = "rgb(246,194,59)";
-		if (carres[i].innerHTML == "<h1>128</h1>")
-		 	carres[i].style.backgroundColor = "rgb(237,207,114)";
-		 if (carres[i].innerHTML == "<h1>256</h1>")
-		 	carres[i].style.backgroundColor = "rgb(237,204,97)";
+		var nb = parseInt(carres[i].textContent);
+		carres[i].style.backgroundColor = tile_colors[nb] || "#17123b";
+		carres[i].style.color = nb >= 128 ? "#ffffff" : "#17123b";
 		i++;
 	}
 

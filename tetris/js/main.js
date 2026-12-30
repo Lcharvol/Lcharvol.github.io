@@ -110,22 +110,8 @@ function	move_pieces_down()
 
 function	get_the_color(nb)
 {
-	if (nb % 8 == 0)
-		return("rgb(230, 126, 34),rgb(231, 76, 60)");
-	if (nb % 8 == 1)
-		return("rgb(52, 73, 94),rgb(44, 62, 80)");
-	if (nb % 8 == 2)
-		return("rgb(155, 89, 182),rgb(142, 68, 173)");
-	if (nb % 8 == 3)
-		return("rgb(52, 152, 219),rgb(41, 128, 185)");
-	if (nb % 8 == 4)
-		return("rgb(46, 204, 113),rgb(39, 174, 96)");
-	if (nb % 8 == 5)
-		return("rgb(26, 188, 156),rgb(22, 160, 133)");
-	if (nb % 8 == 6)
-		return("rgb(241, 196, 15),rgb(243, 156, 18)");
-	if (nb % 8 == 7)
-		return("rgb(149, 165, 166),rgb(127, 140, 141)");
+	var colors = ["#ff8a2b", "#4d86ff", "#ffc629", "#e0486f", "#2fb67c", "#ff9ec0", "#a78bfa"];
+	return(colors[nb % colors.length] + "," + colors[nb % colors.length]);
 }
 
 function	actu_map()
@@ -450,7 +436,7 @@ function	check_end_of_game()
 	{
 		if (map[0][i] != 0)
 		{
-			fixed_block.innerHTML += "<div id=\"game_over\"><p>Game over</p></div>";
+			fixed_block.innerHTML += "<div id=\"game_over\"><p>Perdu</p></div>";
 			return(1);
 		}
 		i++;
