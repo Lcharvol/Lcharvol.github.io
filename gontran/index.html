@@ -3,20 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Gontran, le majordome de vos documents sur Mac</title>
+    <title>Gontran, le majordome de vos papiers sur iPhone</title>
     <meta
       name="description"
       content="Demandez à Gontran : il retrouve la réponse dans vos papiers, et vous montre le document d’où elle vient."
     />
     <meta name="theme-color" content="#fcfcfd" />
     <meta property="og:title" content="Demandez à Gontran. Il sait où c’est rangé." />
-    <meta property="og:description" content="Le majordome de vos documents, sur votre Mac." />
+    <meta property="og:description" content="Le majordome de vos papiers, sur votre iPhone." />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/png" href="./icon.png" />
     <link rel="apple-touch-icon" href="./icon.png" />
-    <script type="module" crossorigin src="./assets/index-CszJgfVd.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/style-BxOYsZW_.js">
-    <link rel="stylesheet" crossorigin href="./assets/style-zudj6-OE.css">
+    <script type="module" crossorigin src="./assets/index-BypBHYVv.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/style-Crt7GUlr.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-Bcuun1D6.css">
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
@@ -61,7 +61,7 @@
             <div class="questions">
               <button type="button" data-question="bail" aria-pressed="false">Quand finit mon bail&nbsp;?</button>
               <button type="button" data-question="plombier" aria-pressed="false">Combien ai-je payé le plombier&nbsp;?</button>
-              <button type="button" data-question="medecin" aria-pressed="false">Qu’a dit le médecin pour Léa&nbsp;?</button>
+              <button type="button" data-question="franchise" aria-pressed="false">Quelle est ma franchise pour un dégât des eaux&nbsp;?</button>
             </div>
             <p class="fine">Démonstration avec des documents fictifs.</p>
             <p id="live" class="sr-only" aria-live="polite"></p>
@@ -87,20 +87,30 @@
 
       <section id="app" class="app wrap">
         <h2>Une réponse claire. Et&nbsp;la&nbsp;preuve, juste&nbsp;derrière.</h2>
-        <p class="lead">Gontran cite le document, et vous le rouvrez en un clic. Vous pouvez l’interroger directement, et Gontran vous suggère la question suivante.</p>
-        <div class="screens">
-          <img class="screen-chat" src="./app-reponse.webp" width="1360" height="800" loading="lazy"
-            alt="L’app Gontran sur Mac. À la question « Quand finit mon bail ? », il répond : le 31 août 2027, avec trois mois de préavis, et cite le fichier Bail appartement.pdf." />
-          <img class="screen-doc" src="./app-document.webp" width="1000" height="720" loading="lazy"
-            alt="Le même bail, ouvert dans Gontran, avec son échéance et le dernier jour pour résilier : le 31 mai 2027." />
+        <p class="lead">Gontran cite le passage où il a lu la réponse, et vous rouvrez le document d’un geste.</p>
+        <div class="phones" role="img" aria-label="Aperçu de l’app sur iPhone. À la question « Quand finit mon bail ? », Gontran répond : le 31 août 2027, et montre le passage du bail. Un second écran liste les prochaines dates : assurance habitation, bail, garantie du lave-linge.">
+          <div class="phone" aria-hidden="true">
+            <p class="phone-title">Mon bail</p>
+            <p class="bubble mine">Quand finit mon bail&nbsp;?</p>
+            <p class="phone-reply">Le 31&nbsp;août&nbsp;2027. Le préavis est de trois mois.</p>
+            <p class="phone-quote"><b>Bail appartement</b>Le présent bail prend fin <mark>le 31&nbsp;août&nbsp;2027</mark>. Le préavis du locataire est de trois mois.</p>
+            <p class="phone-ask">Demandez à Gontran</p>
+          </div>
+          <div class="phone" aria-hidden="true">
+            <p class="phone-title">Échéances</p>
+            <p class="phone-date"><b>Assurance habitation</b>À régler avant le 30&nbsp;avril</p>
+            <p class="phone-date"><b>Garantie lave-linge</b>Jusqu’au 3&nbsp;mai&nbsp;2027</p>
+            <p class="phone-date"><b>Bail appartement</b>Prend fin le 31&nbsp;août&nbsp;2027</p>
+          </div>
         </div>
+        <p class="fine">Illustration, avec des documents fictifs. L’app est en préparation.</p>
       </section>
 
       <section id="confier" class="band">
         <div class="split wrap">
           <div class="text">
-            <h2>Donnez-lui la&nbsp;pile.</h2>
-            <p class="lead">Baux, factures, contrats, garanties. Glissez vos PDF, vos fichiers Word, vos photos ou un dossier entier dans l’app. Il les lit, les classe, et garde une copie de chaque original. Il peut aussi ranger tout seul ce qui arrive dans un dossier de votre Mac.</p>
+            <h2>Scannez la&nbsp;pile.</h2>
+            <p class="lead">Baux, factures, contrats, garanties. Prenez vos papiers en photo, ou choisissez vos PDF et vos images. Gontran les lit et garde l’original.</p>
           </div>
           <div class="scene pile" aria-hidden="true">
             <div class="card paper p1"><b>Garantie lave-linge</b><i></i><i class="short"></i><p>Valable jusqu’au <mark>3&nbsp;mai&nbsp;2027</mark></p><i></i></div>
@@ -114,93 +124,57 @@
       <section>
         <div class="split flip wrap">
           <div class="text">
-            <h2>Dites-lui le&nbsp;reste.</h2>
-            <p class="lead">Tout n’est pas écrit quelque part. Demandez-lui de le retenir, il s’en souviendra la prochaine fois. Et si ça change, vous corrigez.</p>
+            <h2>Il propose, vous&nbsp;validez.</h2>
+            <p class="lead">Un nom, un domaine, un montant, une date limite&nbsp;: Gontran remplit la fiche et montre où il l’a lu. Vous corrigez si besoin. Rien n’est rangé sans votre accord.</p>
           </div>
-          <div class="scene notes" aria-hidden="true">
-            <p class="bubble mine">Léa chausse du 31.</p>
-            <p class="bubble mine">Le double des clés est chez Mme&nbsp;Roussel.</p>
-            <p class="bubble mine">Maman est née un 14&nbsp;octobre.</p>
-            <p class="bubble"><i class="icon3d is-memory"></i>C’est retenu.</p>
+          <div class="scene" aria-hidden="true">
+            <div class="card list">
+              <p class="list-title"><b>Ranger ce papier</b></p>
+              <p><b>Nom</b><span>Facture d’électricité</span></p>
+              <p><b>Domaine</b><span>Logement</span></p>
+              <p><b>Montant</b><span>124,20&nbsp;€</span><mark>«&nbsp;Total TTC à payer&nbsp;: 124,20&nbsp;€&nbsp;»</mark></p>
+              <p><b>Date limite</b><span>20&nbsp;décembre</span><mark>«&nbsp;À régler avant le 20&nbsp;décembre&nbsp;»</mark></p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="contrats" class="band">
+      <section id="dates" class="band">
         <div class="split wrap">
           <div class="text">
-            <h2>Résiliez à&nbsp;temps.</h2>
-            <p class="lead">Gontran repère vos contrats&nbsp;: leur prix, leur fin, et le dernier jour pour résilier. Gardez les dates qui comptent, ajoutez les vôtres&nbsp;: il vous les rappelle avant, aux moments que vous choisissez. Un abonnement en ligne, sans papier&nbsp;? Ajoutez-le aussi.</p>
+            <h2>Payez à&nbsp;temps.</h2>
+            <p class="lead">Gontran repère les dates limites de vos papiers. Gardez celles qui comptent&nbsp;: votre iPhone vous les rappelle avant, même si l’app est fermée.</p>
           </div>
           <div class="scene" aria-hidden="true">
             <div class="card list">
-              <p class="list-title"><b>Vos contrats</b><span>1&nbsp;016,88&nbsp;€ par an</span></p>
-              <p><b>Assurance habitation</b><span>189&nbsp;€ par an</span><mark>À résilier avant le 30&nbsp;avril</mark></p>
-              <p><b>Salle de sport</b><span>39&nbsp;€ par mois</span><mark>À résilier avant le 12&nbsp;juin</mark></p>
-              <p><b>Internet</b><span>29,99&nbsp;€ par mois</span>Sans engagement</p>
+              <p class="list-title"><b>À venir</b></p>
+              <p><b>Facture d’électricité</b><span>dans 3 jours</span><mark>124,20&nbsp;€ à régler</mark></p>
+              <p><b>Taxe foncière</b><span>dans 3 semaines</span></p>
+              <p><b>Assurance habitation</b><span>dans 2 mois</span></p>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="dossiers">
-        <div class="split flip wrap">
-          <div class="text">
-            <h2>Il réunit vos&nbsp;pièces.</h2>
-            <p class="lead">Une location, un prêt, les impôts. Gontran cherche les pièces demandées dans vos papiers, et vous dit celles qui manquent. Ajoutez-les directement au bon endroit. Pour toute autre démarche, écrivez votre propre liste.</p>
-          </div>
-          <div class="scene" aria-hidden="true">
-            <div class="card list">
-              <p class="list-title"><b>Location</b><span>4 pièces sur 5</span></p>
-              <p class="has"><b>Pièce d’identité</b><span>Carte identité.jpg</span></p>
-              <p class="has"><b>Contrat de travail</b><span>Contrat.pdf</span></p>
-              <p class="has"><b>3 dernières fiches de paie</b><span>3 fichiers</span></p>
-              <p class="has"><b>Avis d’imposition</b><span>Avis 2026.pdf</span></p>
-              <p class="misses"><b>Justificatif de domicile</b><span>Il manque</span></p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="donnees" class="band data">
+      <section id="donnees" class="data">
         <div class="wrap">
-          <h2>Vos fichiers restent sur&nbsp;votre&nbsp;Mac.</h2>
-          <p class="lead">Gontran les range chez vous, pas sur un serveur à lui. L’IA ne reçoit que ce qu’elle doit lire pour travailler.</p>
+          <h2>Vos papiers restent sur&nbsp;votre&nbsp;iPhone.</h2>
+          <p class="lead">Gontran les range chez vous, pas sur un serveur à lui. L’IA qui les lit est celle de votre iPhone.</p>
           <div class="flow">
             <div class="card">
-              <h3>Sur votre Mac</h3>
+              <h3>Sur votre iPhone</h3>
               <ul>
-                <li>Vos fichiers et leurs copies</li>
-                <li>Le classement que Gontran en fait</li>
-                <li>Vos conversations</li>
+                <li>Vos papiers et leur classement</li>
+                <li>Vos questions et les réponses</li>
+                <li>L’IA qui lit et qui répond</li>
               </ul>
             </div>
-            <div class="card sent">
-              <h3>Ce qui part vers l’IA</h3>
+            <div class="card">
+              <h3>Ce que Gontran reçoit de vos papiers</h3>
               <ul>
-                <li><b>Quand vous rangez un document,</b> son texte, pour que Claude le lise.</li>
-                <li><b>Quand vous posez une question,</b> la question et les passages utiles à la réponse.</li>
-                <li><b>Quand il cherche vos contrats,</b> le texte des documents qui y ressemblent.</li>
-                <li><b>Quand il prépare un dossier,</b> le nom et le début de chacun de vos documents.</li>
+                <li><b>Rien.</b> Lire un papier ou répondre à une question ne passe par aucun serveur de Gontran.</li>
+                <li><b>Votre sauvegarde</b> est celle de votre iPhone, dans votre iCloud si vous l’avez activée.</li>
               </ul>
-            </div>
-          </div>
-          <p class="fine">Avec l’abonnement, ces textes passeront par le serveur de Gontran avant d’arriver à l’IA. Vos fichiers, eux, resteront sur votre Mac.</p>
-        </div>
-      </section>
-
-      <section>
-        <div class="split wrap">
-          <div class="text">
-            <h2>Il demande avant de&nbsp;supprimer.</h2>
-            <p class="lead">Si l’IA veut supprimer quelque chose, Gontran vous demande d’abord votre accord. Et ce qui est supprimé reste 30&nbsp;jours dans une corbeille.</p>
-          </div>
-          <div class="scene" aria-hidden="true">
-            <div class="card ask">
-              <b>Supprimer cet élément&nbsp;?</b>
-              <p class="ask-item"><span>Document</span>Facture plomberie.pdf</p>
-              <p>Il sera retiré de Gontran avec tous ses liens.</p>
-              <div><span class="fake-button">Annuler</span><span class="fake-button is-danger">Supprimer</span></div>
             </div>
           </div>
         </div>
@@ -211,60 +185,36 @@
           <h2>Avant de l’engager</h2>
           <div>
             <details>
-              <summary>De quoi ai-je besoin&nbsp;?</summary>
-              <p>D’un Mac sous macOS 13 ou plus récent. L’IA sera comprise dans l’abonnement.</p>
+              <summary>Quel iPhone faut-il&nbsp;?</summary>
+              <p>Un iPhone 15 Pro ou 15 Pro Max, ou n’importe quel modèle sorti depuis l’iPhone 16, avec iOS 26 et Apple Intelligence activée. L’iPhone 15 et l’iPhone 15 Plus ne conviennent pas&nbsp;: ils n’ont pas l’IA dont Gontran a besoin. L’app le vérifiera avant de vous proposer l’essai.</p>
             </details>
             <details>
               <summary>Combien ça coûte&nbsp;?</summary>
               <p>9,99&nbsp;€ par mois, IA comprise, après 14&nbsp;jours d’essai gratuit. Sans engagement. L’abonnement est encore en préparation&nbsp;: réserver votre essai ne vous engage à rien, et vous ne payez rien aujourd’hui.</p>
             </details>
             <details>
-              <summary>Lit-il les scans et les photos&nbsp;?</summary>
-              <p>Oui, en PDF, JPG, PNG ou HEIC, le format des photos de l’iPhone. La reconnaissance de texte de votre Mac s’en charge, sans que l’image quitte votre ordinateur. Il lit aussi les PDF que vous envoient votre banque ou votre assurance, les fichiers Word (.docx) et les fichiers texte. Une capture d’écran&nbsp;? Collez-la dans la conversation pour l’ajouter.</p>
+              <summary>Que deviennent mes papiers si j’arrête&nbsp;?</summary>
+              <p>Vous les gardez. Sans abonnement, vous pourrez toujours les lire, les corriger, les exporter et recevoir vos rappels. Seuls l’ajout de nouveaux papiers et les questions s’arrêteront.</p>
             </details>
             <details>
-              <summary>Puis-je chercher un mot dans mes documents&nbsp;?</summary>
-              <p>Oui. Tapez un nom, un montant ou un mot, avec ou sans accents. Gontran trouve les documents qui le contiennent, et les ouvre sur le bon passage. Cette recherche se fait sur votre Mac, sans passer par l’IA.</p>
-            </details>
-            <details>
-              <summary>Et si mon PDF a un mot de passe&nbsp;?</summary>
-              <p>Gontran vous le demande pour lire le document, et ne le garde pas.</p>
-            </details>
-            <details>
-              <summary>Peut-il comparer plusieurs documents&nbsp;?</summary>
-              <p>Oui, jusqu’à 10 à la fois. Cochez vos devis ou vos contrats dans la liste, puis demandez-lui de les comparer ou de les résumer. Vous pouvez enregistrer la conversation en PDF, ou coller une réponse dans un email avec sa mise en forme.</p>
+              <summary>Lit-il les photos et les scans&nbsp;?</summary>
+              <p>Oui, en PDF, JPG, PNG ou HEIC, le format des photos de l’iPhone. Votre iPhone reconnaît le texte sans envoyer l’image.</p>
             </details>
             <details>
               <summary>Peut-il se tromper&nbsp;?</summary>
-              <p>Oui, comme toute IA. C’est pour cela que vous pouvez rouvrir le document et vérifier. S’il a mal lu un contrat, corrigez le prix ou la date vous-même. S’il en a oublié un, ajoutez-le.</p>
+              <p>Oui, comme toute IA. C’est pour cela qu’il montre le passage qu’il a lu, et que vous pouvez rouvrir le document pour vérifier. S’il ne trouve pas, il doit vous le dire.</p>
             </details>
             <details>
-              <summary>Et si un contrat se renouvelle tout seul&nbsp;?</summary>
-              <p>Gontran calcule la prochaine échéance et le dernier jour pour résilier, puis vous repropose un rappel chaque année. Vos documents disent rarement pour combien de temps un contrat est reconduit&nbsp;: il compte un an, et vous le dit. Vous pouvez aussi exporter la liste de vos contrats pour l’ouvrir dans Excel ou Numbers.</p>
+              <summary>Faut-il une connexion&nbsp;?</summary>
+              <p>Pas pour vos papiers. Vous pourrez les ranger, les retrouver et poser vos questions sans réseau. Il en faut une pour prendre l’abonnement.</p>
             </details>
             <details>
-              <summary>Mes dates peuvent-elles aller dans mon agenda&nbsp;?</summary>
-              <p>Oui. Gontran prépare chaque date pour l’agenda de votre Mac, comme Calendrier ou Outlook. Vous n’avez plus qu’à l’accepter. Aucun compte Google n’est nécessaire.</p>
-            </details>
-            <details>
-              <summary>Faut-il ouvrir l’app à chaque question&nbsp;?</summary>
-              <p>Non. Tant que Gontran est lancé, un raccourci clavier ouvre une petite barre par-dessus l’app que vous utilisez. Vous écrivez votre question, il vous répond.</p>
-            </details>
-            <details>
-              <summary>Peut-il surveiller quelque chose pour moi&nbsp;?</summary>
-              <p>Oui, cela s’appelle un suivi. Dites-lui par exemple&nbsp;: «&nbsp;Le 1er de chaque mois, rappelle-moi les échéances qui arrivent.&nbsp;» Il s’en charge à l’heure dite et vous prévient s’il y a du nouveau. Vous retrouvez ce qu’il a trouvé les 20 dernières fois. Il ne peut rien envoyer ni modifier. Votre Mac doit être allumé et Gontran ouvert. Comme pour vos questions, l’IA reçoit les passages utiles.</p>
+              <summary>Et si je perds mon iPhone&nbsp;?</summary>
+              <p>Vos papiers feront partie de la sauvegarde de votre iPhone. Sans sauvegarde iCloud ni export, ils seraient perdus avec lui&nbsp;: Gontran n’en a aucune copie. L’app vous préviendra.</p>
             </details>
             <details>
               <summary>J’ai supprimé un document par erreur. Est-il perdu&nbsp;?</summary>
-              <p>Non. Les documents, les conversations, les suivis et ce que Gontran a retenu restent 30&nbsp;jours dans la corbeille, sur votre Mac. Un clic les remet à leur place. Vous pouvez aussi la vider vous-même.</p>
-            </details>
-            <details>
-              <summary>Puis-je faire une sauvegarde&nbsp;?</summary>
-              <p>Oui, et elle peut se faire toute seule. Choisissez un dossier, sur un disque externe par exemple&nbsp;: chaque jour où Gontran est ouvert, il y copie vos documents d’origine, vos conversations, ce que vous lui avez dit de retenir, vos dates à ne pas manquer et vos suivis. Vous pouvez tout restaurer quand vous voulez. La sauvegarde n’est pas chiffrée&nbsp;: gardez-la en lieu sûr.</p>
-            </details>
-            <details>
-              <summary>Que deviennent mes fichiers si j’arrête&nbsp;?</summary>
-              <p>Rien. Vos originaux n’ont pas bougé, et les copies de Gontran sont dans un dossier de votre Mac.</p>
+              <p>Non. Il reste 30&nbsp;jours dans la corbeille de l’app, d’où vous pouvez le remettre à sa place.</p>
             </details>
           </div>
         </div>
