@@ -14,9 +14,9 @@
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/png" href="./icon.png" />
     <link rel="apple-touch-icon" href="./icon.png" />
-    <script type="module" crossorigin src="./assets/index-BypBHYVv.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/style-Crt7GUlr.js">
-    <link rel="stylesheet" crossorigin href="./assets/style-Bcuun1D6.css">
+    <script type="module" crossorigin src="./assets/index-DgrGq6vK.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/style-DhwgYQcg.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-CPXlDhaU.css">
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
@@ -34,7 +34,7 @@
           <a href="#app">L’app</a>
           <a href="#donnees">Vos données</a>
           <a href="#questions">Questions</a>
-          <a class="button" href="#obtenir">L’obtenir</a>
+          <a class="button" href="#obtenir">Télécharger</a>
         </nav>
       </div>
     </header>
@@ -51,6 +51,7 @@
         </h1>
         <p class="lead">Confiez-lui vos papiers. Il retrouve la réponse, et vous montre le document d’où elle vient.</p>
         <div data-offer></div>
+        <p class="hero-mac" data-mac>Vous avez un Mac&nbsp;? <a href="#mac">Télécharger la version Mac</a></p>
       </section>
 
       <section id="demo" class="band">
@@ -103,7 +104,7 @@
             <p class="phone-date"><b>Bail appartement</b>Prend fin le 31&nbsp;août&nbsp;2027</p>
           </div>
         </div>
-        <p class="fine">Illustration, avec des documents fictifs. L’app est en préparation.</p>
+        <p class="fine">Illustration, avec des documents fictifs. L’app iPhone est en préparation.</p>
       </section>
 
       <section id="confier" class="band">
@@ -180,6 +181,7 @@
               </ul>
             </div>
           </div>
+          <p class="fine" data-mac><b>Sur Mac,</b> vos papiers restent aussi chez vous, mais l’IA n’est pas dans l’ordinateur&nbsp;: les textes utiles à la réponse partent vers celle que vous avez connectée, avec votre propre compte.</p>
         </div>
       </section>
 
@@ -194,6 +196,10 @@
             <details>
               <summary>Combien ça coûte&nbsp;?</summary>
               <p>9,99&nbsp;€ par mois, IA comprise, après 14&nbsp;jours d’essai gratuit. Sans engagement. L’abonnement est encore en préparation&nbsp;: réserver votre essai ne vous engage à rien, et vous ne payez rien aujourd’hui.</p>
+            </details>
+            <details data-mac>
+              <summary>Et sur Mac&nbsp;?</summary>
+              <p>La version Mac se télécharge dès maintenant, gratuitement. C’est une app à part&nbsp;: elle demande macOS&nbsp;13 ou plus récent, et votre propre abonnement Claude. Au premier lancement, elle vous aide à installer Claude Code, le programme d’Anthropic qui lit vos papiers et vous répond.</p>
             </details>
             <details>
               <summary>Que deviennent mes papiers si j’arrête&nbsp;?</summary>
@@ -237,8 +243,20 @@
 
       <section id="obtenir" class="get wrap">
         <img src="./gontran-salue.webp" alt="Gontran s’incline en souriant." width="616" height="791" loading="lazy" />
-        <h2>À votre service.</h2>
-        <div data-offer></div>
+        <h2>Télécharger Gontran</h2>
+        <div class="apps">
+          <div class="card">
+            <h3>iPhone</h3>
+            <p id="iphone-soon" class="lead">Bientôt disponible</p>
+            <div data-offer></div>
+          </div>
+          <div id="mac" class="card" data-mac>
+            <h3>Mac</h3>
+            <p class="lead">Gratuit</p>
+            <p class="app-needs">macOS&nbsp;13 ou plus récent, et votre propre abonnement Claude.</p>
+            <div id="mac-offer"></div>
+          </div>
+        </div>
       </section>
     </main>
 
